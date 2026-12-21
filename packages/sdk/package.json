@@ -62,7 +62,7 @@
   "devDependencies": {
     "@hey-api/client-fetch": "latest",
     "tsup": "^9.0.0",
-    "typescript": "^6.0.2"
+    "typescript": "^7.1.2"
   },
   "publishConfig": {
     "access": "public"
